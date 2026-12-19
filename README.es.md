@@ -12,6 +12,10 @@ Das un dominio, por ejemplo `miempresa.com`. tyrecon busca las direcciones que c
 
 Los hallazgos proceden de comprobaciones automáticas y no se validan manualmente.
 
+| Inicio interactivo | Inventario y resultados |
+|---|---|
+| ![Pantalla inicial de tyrecon](docs/assets/tui-start.png) | ![Vista de resultados de tyrecon](docs/assets/tui-results.png) |
+
 ## Úsalo con responsabilidad
 
 Usa tyrecon **solo en sitios tuyos o con permiso por escrito** de su dueño. Los autores no se hacen responsables del mal uso. Lee [DISCLAIMER.md](DISCLAIMER.md) antes de empezar.

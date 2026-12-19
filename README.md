@@ -12,6 +12,10 @@ You give it a domain, for example `mycompany.com`. tyrecon looks for the address
 
 Findings come from automated checks and are not validated manually.
 
+| Interactive start | Live inventory and findings |
+|---|---|
+| ![tyrecon start screen](docs/assets/tui-start.png) | ![tyrecon results view](docs/assets/tui-results.png) |
+
 ## Use it responsibly
 
 Use tyrecon **only on sites you own or have written permission to assess**. The authors are not responsible for misuse. Read [DISCLAIMER.md](DISCLAIMER.md) before you start.
