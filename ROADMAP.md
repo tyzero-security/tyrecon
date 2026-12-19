@@ -19,5 +19,5 @@ What exists today, and what is planned. Nothing here is a release promise.
 
 ## Known gaps
 
-- Windows and macOS builds are cross-compiled and tested in CI; they have had less real-world use than Linux.
+- Windows builds are cross-compiled and tested in CI; they have had less real-world use than Linux and macOS.
 - On Windows, checkpoint privacy relies on the owner of the data directory, not on its access list.
