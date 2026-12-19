@@ -11,7 +11,8 @@ Banner probes are tested against recorded responses in `fixtures/probes`, which 
 | Platform | Status |
 |---|---|
 | Linux AMD64 | Used day to day: tests, packaging, installer and real scans. |
-| Linux ARM64, macOS AMD64/ARM64, Windows AMD64/ARM64 | Cross-compiled and tested in CI. Archive installation has had little real-world use. |
+| macOS | Verified on real hardware and tested in CI (Developer ID signing and notarization remain pending). |
+| Linux ARM64, Windows AMD64/ARM64 | Cross-compiled and tested in CI. Archive installation has had little real-world use. |
 
 On Windows the console is switched to UTF-8, and report file names avoid reserved device names (`aux`, `con`, `nul`, `com1`). The Windows update path was exercised under Wine, not on a native machine.
 

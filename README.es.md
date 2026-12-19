@@ -33,7 +33,7 @@ Descarga el paquete desde la publicación oficial. **Antes de extraerlo o ejecut
 gh attestation verify ARCHIVO --repo tyzero-security/tyrecon --signer-workflow tyzero-security/tyrecon/.github/workflows/release.yml --source-ref refs/tags/vVERSION
 ```
 
-Sustituye `ARCHIVO` por el nombre exacto del `.tar.gz` o `.zip` y `VERSION` por la versión de la publicación, por ejemplo `0.2.0`. Si la verificación falla o no hay atestación, no instales el paquete. El archivo `checksums.sha256` ayuda a detectar descargas dañadas, pero, si llega junto al paquete, no demuestra quién lo publicó. Las versiones anteriores a este proceso no tienen atestación: compílalas desde el código o verifica una huella recibida por un canal independiente.
+Sustituye `ARCHIVO` por el nombre exacto del `.tar.gz` o `.zip` y `VERSION` por la versión de la publicación, por ejemplo `0.2.1`. Si la verificación falla o no hay atestación, no instales el paquete. El archivo `checksums.sha256` ayuda a detectar descargas dañadas, pero, si llega junto al paquete, no demuestra quién lo publicó. Las versiones anteriores a este proceso no tienen atestación: compílalas desde el código o verifica una huella recibida por un canal independiente.
 
 ### Linux
 
@@ -160,7 +160,7 @@ Guarda la versión anterior; para volver atrás: `tyrecon update --rollback`. Tu
 
 ## Estado del proyecto
 
-Versión 0.2.0 (vista previa). Se ha probado a fondo en Linux. En Windows se ha comprobado que compila y que el escaneo, los informes y la actualización funcionan bajo el emulador Wine, pero no en un Windows real todavía. En macOS solo se ha comprobado que compila. Si algo falla en tu sistema, cuéntalo (ver [SECURITY.md](SECURITY.md) para problemas de seguridad y [CONTRIBUTING.md](CONTRIBUTING.md) para el resto).
+Versión 0.2.1 (vista previa). Se ha probado a fondo en Linux y también está probado y funcionando en macOS. En Windows se ha comprobado que compila y que el escaneo, los informes y la actualización funcionan bajo el emulador Wine, pero no en un Windows real todavía. Si algo falla en tu sistema, cuéntalo (ver [SECURITY.md](SECURITY.md) para problemas de seguridad y [CONTRIBUTING.md](CONTRIBUTING.md) para el resto).
 
 ## Más información
 

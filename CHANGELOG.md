@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 0.2.1 - preview (2026-12-19)
+
+### Changed
+- Migrated Go module path, `tyrecon update` attestation verification, workflows, and documentation to `tyzero-security/tyrecon`.
+- Grouped `github/codeql-action/*` Dependabot updates (`v4.39.6`) and moved Dependabot auto-merge from `pull_request_target` to `workflow_run`.
+- Aligned `DISCLAIMER.md`, `NOTICE`, `CONTRIBUTING.md`, and READMEs for public distribution.
+
+### Security
+- Upgraded Go toolchain to `1.27.5` (addressing `GO-2026-7052`, `GO-2026-7051`, `GO-2026-7049`, and `GO-2026-7038`) and updated `golang.org/x/net` to `v0.65.0`, `golang.org/x/sys` to `v0.51.0`, and `golang.org/x/text` to `v0.45.0`.
+- Re-built and attested release archives directly under `tyzero-security/tyrecon` so `gh attestation verify` and `tyrecon update` validate cleanly against the organization repository.
+
 ## 0.2.0 - preview (2026-12-10)
 
 ### Added
